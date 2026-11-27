@@ -1,4 +1,4 @@
-# CS50x 2026 Journey
+# CS50 2026 Journey
 
 ## About This Repository
 
